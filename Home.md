@@ -22,7 +22,10 @@ Go to a new window in the server, and go to the directory where you saved the fi
 scp Fast_1.txt fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/Exercise_1/ (mailto:fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/)
 
 ▪	Create a nano script to count the number of fasta sequences in the files: script.sh
-nano Count-fasta
+nano Count-fasta.txt
+
+Count_fasta - 
+grep ?
 
 ▪	Run the script: bash script.sh
 
