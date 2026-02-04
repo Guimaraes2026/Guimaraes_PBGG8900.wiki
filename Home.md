@@ -19,13 +19,16 @@ cd Exercise_1
 ▪	Transfer the two Fasta files from Local to this Directory.
 Go to a new window in the server, and go to the directory where you saved the files - Downloads
 
-scp Fast_1.txt fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/Exercise_1/ (mailto:fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/)
+scp Fasta_1.txt fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/Exercise_1/ 
+scp Fasta_2.txt fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/Exercise_1/ 
 
 ▪	Create a nano script to count the number of fasta sequences in the files: script.sh
-nano Count-fasta.txt
 
-Count_fasta - 
-grep ?
+nano count_fasta.sh  #create a text file containing the command line named count_fasta.sh
+grep -c "^>" arquivo.fasta #  -c only count the lines and dont show, and starting with >, rule in fasta files.
+
+grep -c ">" Fasta_1.txt # as both fasta files are listed in the sh file, you need to run the coommand 1x.
+grep -c ">" Fasta_2.txt
 
 ▪	Run the script: bash script.sh
-
+bash count_fasta.sh arquivo.Fasta_1.txt Fasta_2.txt # additional command is ./count_fasta...
