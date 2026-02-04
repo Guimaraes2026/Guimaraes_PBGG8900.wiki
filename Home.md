@@ -17,7 +17,9 @@ mkdir Exercise_1
 cd Exercise_1
 
 ▪	Transfer the two Fasta files from Local to this Directory.
-scp Text_1.txt [fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/](mailto:fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/)
+Go to a new window in the server, and go to the directory where you saved the files - Downloads
+
+scp Fast_1.txt fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/Exercise_!(mailto:fc50053@txfer.gacrc.uga.edu:/scratch/fc50043/Commandline_lab/)
 
 ▪	Create a nano script to count the number of fasta sequences in the files: script.sh
 
