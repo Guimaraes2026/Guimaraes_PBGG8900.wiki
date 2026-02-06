@@ -8,10 +8,10 @@ Download the Zebrafish protein sequences.
 
 gunzip zebrafish.1.protein.faa.gz # unzip file
 
-7. Make database for blast. [Sapelo2 link](https://wiki.gacrc.uga.edu/wiki/BLAST_Databases-Sapelo2)
-makeblastdb
+7. Make database for blast. [Sapelo2 link](https://wiki.gacrc.uga.edu/wiki/BLAST_Databases-Sapelo2).
+**makeblastdb**
 
-8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database. USE sh bash
+8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database. USE sh bash.
 
 **cp** /work/pbgg8900/instructor_data/mgProteome.fasta .
 
