@@ -4,7 +4,7 @@ Introduction to Blast.
 6. Loading the program "Blast"
 Download the Zebrafish protein sequences.
 
-**curl -o **zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
+**curl -o ** zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
 
 **wget or curl** -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download # curl is better becouse you can specified the file to download using -o and the nome of the file. Here only ptn sequences.
 
