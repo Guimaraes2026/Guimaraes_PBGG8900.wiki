@@ -58,13 +58,13 @@ BLASTP analysis of 476 protein queries against the zebrafish genome, using an E-
 "diamond makedb --in zebrafish_db.faa -d zebrafish_db"
 
 #!/bin/bash
-#SBATCH --job-name=Diamond_zebrafish
-#SBATCH --partition=batch
-#SBATCH --ntasks=1
-#SBATCH --mem=10G
-#SBATCH --time=04:00:00
-#SBATCH --output=Diamond_%j.out
-#SBATCH --error=Diamond_%j.err
+#SBATCH --job-name=Diamond_zebrafish \
+#SBATCH --partition=batch \
+#SBATCH --ntasks=1 \
+#SBATCH --mem=10G \
+#SBATCH --time=04:00:00 \
+#SBATCH --output=Diamond_%j.out \
+#SBATCH --error=Diamond_%j.err \
 
 cd $SLURM_SUBMIT_DIR
 module load DIAMOND/3.8.5-gompi-2024a
