@@ -1,6 +1,7 @@
 Homework
 Introduction to Blast.
-6. Loading the program "Blast" \
+
+6. Loading the program "Blast" 
 
 Download the Zebrafish protein sequences.
 
