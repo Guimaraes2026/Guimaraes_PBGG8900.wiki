@@ -18,9 +18,9 @@ Download the Zebrafish protein sequences.
 
 8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database. USE sh bash.
 
-"cp /work/pbgg8900/instructor_data/mgProteome.fasta ." #copy file fasta to run blast from instructor diretory
+"cp /work/pbgg8900/instructor_data/mgProteome.fasta ." #copy file fasta from instructor diretory to your directory to run blast
 
-"
+"nano Blastp_zebrafish.sh  Blast_results_zebrafish.fasta"
 
 9. Discuss the results.
 
