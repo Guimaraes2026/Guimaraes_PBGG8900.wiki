@@ -1,6 +1,5 @@
 Homework
 Introduction to Blast.
-
 6. Loading the program "Blast"
 Download the Zebrafish protein sequences.
 
@@ -22,7 +21,29 @@ Download the Zebrafish protein sequences.
 
 "cp /work/pbgg8900/instructor_data/mgProteome.fasta ." #copy file fasta from instructor diretory to your directory to run blast
 
-"nano Blastp_commands.sh  Blastp_results_zebrafish.fasta"
+"nano Blastp_commands.sh"  
+#!/bin/bash
+#SBATCH --job-name=Blast_zebrafish
+#SBATCH --partition=batch
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user=fc50043@uga.edu
+#SBATCH --ntasks=1
+#SBATCH --mem=10gb
+#SBATCH --time=08:00:00
+#SBATCH --output=Blast_%j.out    # nao vai salvar por cima se rodar mais de uma vez
+#SBATCH --error=BLAST+.%j.err
+cd $SLURM_SUBMIT_DIR
+module load BLAST+/2.16.0-gompi-2024a
+blastp \
+-query mgProteome.fasta \
+-db zebrafish_db \
+-out Blast_results.tsv \
+-evalue 1e-5 \
+-max_target_seqs 5 \
+-num_threads 1 \
+-outfmt 6
+
+"sbatch Blastp_commands.sh"  # file with commands (Blastp_commands) needs to be in the same directory than db and query files.  
 
 9. Discuss the results.
 
