@@ -46,7 +46,8 @@ blastp \
 -outfmt 6
 
 "sbatch Blastp_commands.sh"  # file with commands (Blastp_commands) needs to be in the same directory than db and query files.  /
-# my option outfmt only show statistics. To see aligments, modify nano file and use -outfmt0
+
+my option outfmt only show statistics. To see aligments, modify nano file and use -outfmt0
 
 9. Discuss the results.
 BLASTP analysis of 476 protein queries against the zebrafish genome, using an E-value threshold of 1e−5 and a minimum sequence identity of 30%, identified significant hits for 191 sequences, with 122 classified as high-confidence matches.
