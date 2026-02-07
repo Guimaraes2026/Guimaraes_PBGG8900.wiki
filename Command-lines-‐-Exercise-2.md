@@ -13,14 +13,16 @@ Download the Zebrafish protein sequences.
 7. Make database for blast. [Sapelo2 link](https://wiki.gacrc.uga.edu/wiki/BLAST_Databases-Sapelo2).
 
 "module load blast"  #to see options of Blast in Sapelo 2
-"module load BLAST+/2.16.0-gompi-2024a" #load this version of Blast"    
+
+"module load BLAST+/2.16.0-gompi-2024a" #load this version of Blast" 
+   
 "makeblastdb -in zebrafish.1.protein.faa -out zebrafish_db -dbtype prot"
 
 8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database. # USE sh bash.
 
 "cp /work/pbgg8900/instructor_data/mgProteome.fasta ." #copy file fasta from instructor diretory to your directory to run blast
 
-"nano Blastp_zebrafish.sh  Blast_results_zebrafish.fasta"
+"nano Blastp_commands.sh  Blastp_results_zebrafish.fasta"
 
 9. Discuss the results.
 
