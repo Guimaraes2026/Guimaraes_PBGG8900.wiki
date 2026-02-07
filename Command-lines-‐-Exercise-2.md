@@ -23,17 +23,17 @@ Download the Zebrafish protein sequences.
 
 "nano Blastp_commands.sh"  
 #!/bin/bash
-#SBATCH --job-name=Blast_zebrafish
-#SBATCH --partition=batch
-#SBATCH --mail-type=ALL
-#SBATCH --mail-user=fc50043@uga.edu
-#SBATCH --ntasks=1
-#SBATCH --mem=10gb
-#SBATCH --time=08:00:00
-#SBATCH --output=Blast_%j.out    # nao vai salvar por cima se rodar mais de uma vez
-#SBATCH --error=BLAST+.%j.err
-cd $SLURM_SUBMIT_DIR
-module load BLAST+/2.16.0-gompi-2024a
+#SBATCH --job-name=Blast_zebrafish \ 
+#SBATCH --partition=batch \
+#SBATCH --mail-type=ALL \
+#SBATCH --mail-user=fc50043@uga.edu \
+#SBATCH --ntasks=1 \
+#SBATCH --mem=10gb \
+#SBATCH --time=08:00:00 \
+#SBATCH --output=Blast_%j.out \   # nao vai salvar por cima se rodar mais de uma vez
+#SBATCH --error=BLAST+.%j.err \
+cd $SLURM_SUBMIT_DIR \
+module load BLAST+/2.16.0-gompi-2024a \
 blastp \
 -query mgProteome.fasta \
 -db zebrafish_db \
