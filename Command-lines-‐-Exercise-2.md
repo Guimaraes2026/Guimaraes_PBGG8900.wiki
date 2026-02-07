@@ -53,3 +53,31 @@ blastp \
 BLASTP analysis of 476 protein queries against the zebrafish genome, using an E-value threshold of 1e−5 and a minimum sequence identity of 30%, identified significant hits for 191 sequences, with 122 classified as high-confidence matches.
 
 10. Run the same commands using program "Diamond".
+"module avail diamond"
+"module --default avail"
+"diamond makedb --in zebrafish_db.faa -d zebrafish_db"
+
+#!/bin/bash
+#SBATCH --job-name=Diamond_zebrafish
+#SBATCH --partition=batch
+#SBATCH --ntasks=1
+#SBATCH --mem=10G
+#SBATCH --time=04:00:00
+#SBATCH --output=Diamond_%j.out
+#SBATCH --error=Diamond_%j.err
+
+cd $SLURM_SUBMIT_DIR
+module load DIAMOND/3.8.5-gompi-2024a
+
+diamond blastp \
+  --query mgProteome.fasta \
+  --db zebrafish_db.dmnd \
+  --out Diamond_results.tsv \
+  --outfmt 6 \
+  --evalue 1e-5 \
+  --max-target-seqs 5 \
+  --threads 1
+
+sbatch Diamond_commands.sh
+
+
