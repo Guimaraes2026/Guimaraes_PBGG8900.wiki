@@ -79,6 +79,6 @@ diamond blastp \
   --max-target-seqs 5 \
   --threads 1
 
-sbatch Diamond_commands.sh
+sbatch Blastp_commands_diamond.sh
 
 
