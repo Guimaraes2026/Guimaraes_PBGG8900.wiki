@@ -50,9 +50,17 @@ blastp \
 - my option outfmt only show statistics. To see aligments, modify nano file and use -outfmt0
 
 9. Discuss the results.
+"cut -f1 Blast_results.tsv | sort | uniq | wc -l"  # count number of blast results with at least one confident hit - total 191\
+
+"awk '$3 >= 30 && $11 <= 1e-5 {print $1}' Blast_results.tsv | sort | uniq | wc -l" # selecting using evalue and >30% if identity.\
+
+"grep -c "^>" mgProteome
+# count number of queries \
+
 BLASTP analysis of 476 protein queries against the zebrafish genome, using an E-value threshold of 1e−5 and a minimum sequence identity of 30%, identified significant hits for 191 sequences, with 122 classified as high-confidence matches.
 
-10. Run the same commands using program "Diamond". \
+10. Run the same commands using program "Diamond". 
+
 "module avail diamond" \
 "module --default avail" \
 "diamond makedb --in zebrafish.1.protein.faa -d zebrafish_db" \
