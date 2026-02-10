@@ -13,9 +13,16 @@ scp Fasta_1.txt [fc50053@txfer.gacrc.uga.edu](mailto:fc50053@txfer.gacrc.uga.edu
 
 ▪ Create a nano script to count the number of fasta sequences in the files: script.sh
 
-nano count_fasta.sh
-grep -c "^>" arquivo.fasta #create a text file containing the command line named count_fasta.sh #-c only count the lines and dont show, and starting with >, rule in fasta files.
+"nano count_fasta.sh
+#!/bin/bash
+for file in "$@"
+do
+    count=$(grep -c "^>" "$file")
+    echo "$file: $count sequences"
+done" 
 
-grep -c ">" Fasta_1.txt grep -c ">" Fasta_2.txt # as both fasta files are listed in the sh file, you need to run the coommand 1x.
+$@ → pega todos os argumentos passados na execução do script
+ not add files names in the script
 
-▪ Run the script: bash script.sh bash count_fasta.sh arquivo.Fasta_1.txt Fasta_2.txt # additional command to execute a sh file is ./count_fasta...
+▪ Run the script: 
+"bash script.sh bash count_fasta.sh arquivo.Fasta_1.txt Fasta_2.txt  # additional command to execute a sh file is ./count_fasta...
