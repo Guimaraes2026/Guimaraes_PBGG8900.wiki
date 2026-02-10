@@ -61,7 +61,7 @@ BLASTP analysis of 476 protein queries against the zebrafish genome, using an E-
 10. Run the same commands using program "Diamond". 
 
 "module avail diamond" \
-"module --default avail" \
+"module load DIAMOND/2.1.15-GCC-13.3.0 \
 "diamond makedb --in zebrafish.1.protein.faa -d zebrafish_db" \
 
 nano Blastp_commands_diamond.sh \
@@ -75,7 +75,7 @@ nano Blastp_commands_diamond.sh \
 #SBATCH --error=Diamond_%j.err \
 
 cd $SLURM_SUBMIT_DIR
-module load DIAMOND/3.8.5-gompi-2024a
+module load DIAMOND/2.1.15-GCC-13.3.0
 
 diamond blastp \
   --query mgProteome.fasta \
@@ -88,4 +88,8 @@ diamond blastp \
 
 sbatch Blastp_commands_diamond.sh
 
+FINAL CONCLUSION - A total of 476 queries were submitted to the Diamond search against the zebrafish protein database.
+The search produced 12,267 hits in total. Among these, 6,413 queries had at least one significant hit, and 555 hits met the high-confidence criteria (e-value ≤ 1e-5 and identity ≥ 30%). After filtering for high-confidence matches among the original queries, 204 queries remained. These results indicate that approximately 43% of the submitted queries found reliable matches in the zebrafish proteome under the chosen parameters.
+
+A total of 476 queries were submitted to the BLAST search against the zebrafish protein database. The search produced 695 hits in total. Among these, 191 queries had at least one significant hit, and 122 queries met the high-confidence criteria (e-value ≤ 1e-5 and identity ≥ 30%). These results indicate that approximately 26% of the submitted queries found reliable matches in the zebrafish proteome under the chosen parameters.
 
