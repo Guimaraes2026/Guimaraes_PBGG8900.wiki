@@ -23,7 +23,8 @@ do
     echo "$file: $count sequences"
 done" 
 
-$@ → run script grep -c and count for all files list in the execution of scrip; dont need to add files names in the script
+$@ → run script;  grep -c and count for all files list in the execution of scrip; 
+dont need to add files names in the script
 
 ▪ Run the script: 
 "bash script.sh bash nano_count_fasta.sh arquivo.Fasta_1.txt Fasta_2.txt  # additional command to execute a sh file is ./count_fasta...
