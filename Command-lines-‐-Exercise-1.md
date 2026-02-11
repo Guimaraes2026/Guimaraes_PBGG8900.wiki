@@ -10,7 +10,8 @@ Homework 1- Exercise 1 ▪ Download the Fasta files using the link: – https://
 ▪ Transfer the two Fasta files from Local to this Directory. Go to a new window in the server, and go to the directory where you saved the files - Downloads
 
 scp Fasta_1.txt [fc50053@txfer.gacrc.uga.edu](mailto:fc50053@txfer.gacrc.uga.edu):/scratch/fc50043/Commandline_lab/Exercise_1/ scp Fasta_2.txt [fc50053@txfer.gacrc.uga.edu](mailto:fc50053@txfer.gacrc.uga.edu):/scratch/fc50043/Commandline_lab/Exercise_1/
-NOT work at all!!! Use WinSCP!
+
+NOT work at all!!! Use WinSCP!/
 
 ▪ Create a nano script to count the number of fasta sequences in the files: script.sh
 
