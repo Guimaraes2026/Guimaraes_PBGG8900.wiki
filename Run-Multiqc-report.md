@@ -1,4 +1,4 @@
-- Go the the folder where your fastqc files are
+- Go the the folder where your fastqc files are. We need to generate your fastaqc files previously.
 
 /ml MultiQC/1.20-foss-2023a  # run module
 
