@@ -10,6 +10,7 @@
 /fasterq-dump --split-filesSRR7774156.sra   # commando usado para converter os arquivos dentro da pasta SRR em fastQ. E
 
 / interact # use a node for run this command.
+
 /module load FastQC/0.12.1-Java-11 #ele vai salvar um arquivo de fastqc.html
 
 - Copy the html file to your computer. I uses the WinSCP! 
