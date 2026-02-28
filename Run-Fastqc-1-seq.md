@@ -7,6 +7,7 @@
 /prefetch SRR7774156.sra 
 
 -Run fastQc to check quality of your results. 
+
 /fasterq-dump --split-filesSRR7774156.sra   # commando usado para converter os arquivos dentro da pasta SRR em fastQ. E
 
 / interact # use a node for run this command.
