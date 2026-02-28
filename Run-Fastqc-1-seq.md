@@ -1,11 +1,11 @@
-- First download you data. Use checksum to verify if you hava completed download your data. It a code (letter + number) that apear after you have completed the downlad.
+-First download you data. Use checksum to verify if you hava completed download your data. It a code (letter + number) that apear after you have completed the downlad.
 / md5sum Arabidospis.fa
 
-- Download data from NCBI
+-Download data from NCBI
 /module load SRA-Toolkit/3.2.0-gompi-2024a
 /prefetch SRR7774156.sra 
 
-- Run fastQc to check quality of your results. 
+-Run fastQc to check quality of your results. 
 /fasterq-dump --split-filesSRR7774156.sra   # commando usado para converter os arquivos dentro da pasta SRR em fastQ. E
 
 / interact # use a node for run this command.
