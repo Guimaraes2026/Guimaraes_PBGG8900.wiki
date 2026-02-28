@@ -12,9 +12,7 @@ SRX24803145
 /nano download_rose_data.sh 
 
 "#!/bin/bash"
-
 "/#SBATCH --job-name=Download_NCBI_Data"
-
 "/#SBATCH --partition=batch"
 "/#SBATCH --mail-type=ALL"
 "/#SBATCH --mail-user=fc50043@uga.edu"
