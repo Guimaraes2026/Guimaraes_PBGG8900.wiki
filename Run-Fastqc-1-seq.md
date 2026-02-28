@@ -3,7 +3,9 @@
 / md5sum Arabidospis.fa
 
 -Download data from NCBI
+
 /module load SRA-Toolkit/3.2.0-gompi-2024a
+
 /prefetch SRR7774156.sra 
 
 -Run fastQc to check quality of your results. 
