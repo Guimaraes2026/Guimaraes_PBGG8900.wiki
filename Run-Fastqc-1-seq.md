@@ -13,7 +13,7 @@
 
 /module load FastQC/0.12.1-Java-11 #ele vai salvar um arquivo de fastqc.html
 
-- Copy the html file to your computer. I uses the WinSCP! 
+- Copy the html file to your computer. I use the WinSCP! 
 
 <img width="1434" height="630" alt="image" src="https://github.com/user-attachments/assets/1c8fdc6a-6b6d-487c-b3c7-5b1566c9728e" />
 
