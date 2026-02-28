@@ -1,0 +1,18 @@
+# First download you data. Use checksum to verify if you hava completed download your data. It a code (letter + number) that apear after you have completed the downlad.
+/ md5sum Arabidospis.fa
+
+# Download data from NCBI
+/module load SRA-Toolkit/3.2.0-gompi-2024a
+/prefetch SRR7774156.sra 
+
+# Run fastQc to check quality of your results. 
+/fasterq-dump --split-filesSRR7774156.sra   # commando usado para converter os arquivos dentro da pasta SRR em fastQ. E
+
+/ interact # use a node for run this command.
+/module load FastQC/0.12.1-Java-11 #ele vai salvar um arquivo de fastqc.html
+
+# Copy the html file to your computer. I uses the WinSCP! 
+
+<img width="1434" height="630" alt="image" src="https://github.com/user-attachments/assets/1c8fdc6a-6b6d-487c-b3c7-5b1566c9728e" />
+
+ 
