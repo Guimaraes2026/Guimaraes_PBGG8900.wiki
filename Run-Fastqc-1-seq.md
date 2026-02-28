@@ -1,4 +1,5 @@
--First download you data. Use checksum to verify if you hava completed download your data. It a code (letter + number) that apear after you have completed the downlad.
+-First download you data. Use checksum to verify if you hava completed download your data. It is a code (letter + number) that apear after you have completed the download.
+
 / md5sum Arabidospis.fa
 
 -Download data from NCBI
