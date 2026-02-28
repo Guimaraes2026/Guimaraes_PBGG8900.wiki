@@ -4,17 +4,18 @@
 
 -Download data from NCBI
 
-/module load SRA-Toolkit/3.2.0-gompi-2024a
+/module load SRA-Toolkit/3.2.0-gompi-2024a   # module to donwload SRA data from NCBI
 
 /prefetch SRR7774156.sra 
 
 -Run fastQc to check quality of your results. 
 
-/fasterq-dump --split-files SRR7774156.sra   # commando usado para converter os arquivos dentro da pasta SRR em fastQ. 
+/fasterq-dump --split-files SRR7774156.sra   # command use to convert SRR files in fastq 
 
 / interact # use a node for run this command.
 
-/module load FastQC/0.12.1-Java-11 #ele vai salvar um arquivo de fastqc.html
+/module load FastQC/0.12.1-Java-11
+/ fastqc –o results SRR7774156_1.fastq  #command to generate the fastqc.html report
 
 - Copy the html file to your computer. I use the WinSCP! 
 
