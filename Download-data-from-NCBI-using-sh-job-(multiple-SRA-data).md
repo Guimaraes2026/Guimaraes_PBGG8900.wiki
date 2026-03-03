@@ -26,3 +26,13 @@ prefetch --option-file rose_data.txt"  \ # txt file with SRA codes
 
 - Run job 
 sbatch download_NCBI_Data.sh
+
+-Run fastQc to check quality of your results. 
+
+\fasterq-dump --split-files SRR7774156.sra   # command use to convert SRR files in fastq 
+
+\interact # use a node for run this command.
+
+\ module load FastQC/0.12.1-Java-11
+
+\ fastqc –o results SRR7774156_1.fastq  #command to generate the fastqc.html report
