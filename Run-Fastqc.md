@@ -6,7 +6,7 @@
 
 /module load SRA-Toolkit/3.2.0-gompi-2024a   # module to donwload SRA data from NCBI
 
-/prefetch SRR7774156.sra 
+/prefetch SRR7774156.sra  # command to download a few SRA data from NCBI. If have many, use sh job.
 
 -Run fastQc to check quality of your results. 
 
