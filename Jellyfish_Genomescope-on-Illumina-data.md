@@ -8,6 +8,7 @@ Data are in Cherokee_rose / Jellyfish / Illumina_data
 - Run jellyfish in bash script – nano Jellyfish_Illumina_data.sh
 
 \#!/bin/bash
+
 \#SBATCH --job-name=Jellyfish_illumina
 \#SBATCH --partition=batch
 \#SBATCH --mail-type=ALL
