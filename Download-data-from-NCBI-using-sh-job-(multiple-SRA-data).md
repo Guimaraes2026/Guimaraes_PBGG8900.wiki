@@ -21,8 +21,10 @@ SRX24803145
 #SBATCH --output=Download_data_NCBI_%j.out"   \
 #SBATCH --error=BLAST+.%j.err" \
 cd $SLURM_SUBMIT_DIR" \
-ml SRA-Tollkit/3.2.0-gompi-2024a" \
+ml SRA-Toolkit/3.2.0-gompi-2024a" \
 prefetch --option-file rose_data.txt"  \ # txt file with SRA codes
+
+LIMIT of 20GB to download. Use   prefetch --max-size 0 "$ACC", if want to increase.
 
 - Run job 
 sbatch download_NCBI_Data.sh
