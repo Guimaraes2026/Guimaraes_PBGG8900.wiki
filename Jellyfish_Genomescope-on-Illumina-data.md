@@ -24,3 +24,5 @@ jellyfish count -C -m 19 -s 1000000000 *.fastq -o reads.jf \
 jellyfish histo reads.jf > reads.histo\
 
 sbatch Jellyfish_Illumina_data.sh\
+
+<img width="951" height="285" alt="image" src="https://github.com/user-attachments/assets/4383d07a-085a-4bf3-a00f-02eb25069d3c" />
