@@ -8,7 +8,7 @@ SRX24803145
 
 - Create a bash job to download multiple sequences
 
-/nano download_rose_data.sh 
+/nano download_NCBI_Data.sh 
 
 #!/bin/bash \
 #SBATCH --job-name=Download_NCBI_Data \
@@ -25,4 +25,4 @@ ml SRA-Tollkit/3.2.0-gompi-2024a" \
 prefetch --option-file rose_data.txt"  \ # txt file with SRA codes
 
 - Run job 
-"sbatch download_rose_data.sh.sh"
+sbatch download_NCBI_Data.sh
