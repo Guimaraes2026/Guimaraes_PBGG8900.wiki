@@ -1,4 +1,4 @@
-Run Genomescope on Illumina data of Cherokee Rose (Run jellyfish)/
+Run Genomescope on Illumina data of Cherokee Rose (Run jellyfish)\
 Data are in Cherokee_rose / Jellyfish / Illumina_data
 
 Path to dataset
