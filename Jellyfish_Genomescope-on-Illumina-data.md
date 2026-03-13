@@ -4,7 +4,7 @@ Data are in Cherokee_rose / Jellyfish / Illumina_data
 
 Path to dataset
 cp -r /work/pbgg8900/instructor_data/Genome_Assembly_Data/Illumina_Data . \
-- pra copiar toda a pasta poe cp -r
+- to copy all file in the folder use  cp -r
 
 - Run jellyfish in bash script – nano Jellyfish_Illumina_data.sh
 
