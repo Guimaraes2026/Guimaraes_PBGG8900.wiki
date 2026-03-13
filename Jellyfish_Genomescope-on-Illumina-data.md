@@ -27,3 +27,6 @@ jellyfish histo reads.jf > reads.histo\
 sbatch Jellyfish_Illumina_data.sh\
 
 <img width="951" height="285" alt="image" src="https://github.com/user-attachments/assets/4383d07a-085a-4bf3-a00f-02eb25069d3c" />
+
+<img width="558" height="208" alt="image" src="https://github.com/user-attachments/assets/859cd29f-2fda-4cf8-a646-14333d147d23" />
+
